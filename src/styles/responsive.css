@@ -1,0 +1,199 @@
+/* ==========================================================================
+   Responsive Breakpoints — Consolidated & Conflict-Free
+   ========================================================================== */
+
+/* Tablet & Small Laptop */
+@media (max-width: 1080px) {
+  .site-nav__links,
+  .site-nav__contact {
+    display: none;
+  }
+
+  .site-nav__menu-btn {
+    display: inline-flex;
+  }
+
+  .site-nav__inner {
+    padding: 0.6rem 0.75rem 0.6rem 1.25rem;
+  }
+
+  .section-header {
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+  }
+
+  .section-header__description {
+    justify-self: start;
+  }
+
+  .campaign-spread,
+  .campaign-spread--reverse,
+  .brand-case__details,
+  .social-row,
+  .site-footer__top {
+    grid-template-columns: 1fr;
+  }
+
+  .campaign-spread--reverse .campaign-spread__visuals,
+  .campaign-spread--reverse .campaign-spread__body {
+    order: initial;
+  }
+
+  .campaign-spread__subvisual {
+    width: min(60%, 22rem);
+  }
+}
+
+/* Tablet Portrait */
+@media (max-width: 900px) {
+  .hero {
+    min-height: auto;
+    padding-top: 7.25rem;
+  }
+
+  .hero__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .hero__portrait {
+    max-width: 28rem;
+    justify-self: start;
+  }
+
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .col-4,
+  .col-5,
+  .col-7,
+  .col-8 {
+    grid-column: span 1;
+  }
+
+  .photo-card:first-child {
+    grid-column: span 2;
+  }
+
+  .photo-card:first-child .media-slot {
+    max-width: 34rem;
+  }
+
+  .brand-case__gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .social-row__frames--count-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  :root {
+    --nav-offset: 5.5rem;
+  }
+
+  .site-nav {
+    top: 0.85rem;
+  }
+
+  .hero__actions {
+    width: 100%;
+  }
+
+  .hero__actions .btn-editorial {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  .hero__index {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__portrait {
+    max-width: 100%;
+  }
+
+  .photo-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+  }
+
+  .photo-card:first-child {
+    grid-column: span 1;
+  }
+
+  .photo-card:first-child .media-slot {
+    max-width: none;
+  }
+
+  .photo-card__caption {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+  }
+
+  .photo-card__meta {
+    text-align: left;
+  }
+
+  .spec-ledger__row {
+    grid-template-columns: 1fr;
+    gap: 0.3rem;
+  }
+
+  .campaign-spread__subvisual {
+    width: 100%;
+  }
+
+  .brand-pillars {
+    grid-template-columns: 1fr;
+  }
+
+  .social-row__frames--count-2,
+  .social-row__frames--count-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer__columns {
+    grid-template-columns: 1fr;
+  }
+
+  .lightbox {
+    padding: 1rem;
+  }
+
+  .lightbox__stage {
+    flex-direction: column;
+    justify-content: center;
+    padding-bottom: 4.5rem;
+  }
+
+  .lightbox__figure {
+    max-width: 100%;
+  }
+
+  .lightbox__placeholder-wrap {
+    width: 100%;
+    height: auto;
+    max-width: 92vw;
+    max-height: 62vh;
+  }
+
+  .lightbox__nav {
+    position: fixed;
+    bottom: 1.25rem;
+    z-index: 190;
+    background-color: var(--color-dark);
+  }
+
+  .lightbox__nav--prev {
+    left: 1.25rem;
+  }
+
+  .lightbox__nav--next {
+    right: 1.25rem;
+  }
+}
